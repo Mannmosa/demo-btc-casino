@@ -1,0 +1,9 @@
+mkdir demo-btc-casino
+cd demo-btc-casino
+mkdir backend frontend
+git init
+git add .
+git commit -m "Initial demo BTC casino"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/demo-btc-casino.git
+git push -u origin main
